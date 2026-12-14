@@ -1,0 +1,21 @@
+/* Symbols exported by libevdev.so.
+ * The anonymous version node keeps symbols unversioned; libevdev* covers
+ * the public API (union of upstream libevdev.sym), plus internal log
+ * helpers, crt init/fini and cross-DSO CFI entry points. */
+{
+global:
+    libevdev*;
+    _libevdev_log_msg;
+    _libevdev_log_priority;
+    __cfi_check;
+    __cfi_slowpath;
+    __cfi_slowpath_diag;
+    __ubsan_handle_cfi_check_fail;
+    __ubsan_handle_cfi_check_fail_abort;
+    __ubsan_handle_cfi_bad_type;
+    _init;
+    _fini;
+
+local:
+    *;
+};
