@@ -52,6 +52,8 @@ ohos_source_set("patch_gen_libevdev-third-mmi") {
 ohos_shared_library("libevdev") {
   sources = []
 
+  version_script = "libevdev-map"
+
   configs = [ ":libevdev_config" ]
 
   public_configs = [ ":libevdev_public_config" ]
